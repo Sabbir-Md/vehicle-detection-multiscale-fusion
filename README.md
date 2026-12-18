@@ -38,7 +38,7 @@ The [report](report.pdf) includes the controlled 640-pixel threshold comparison,
 
 ## Contributions
 
-Sabbir led the team, optimized fusion, analyzed errors, wrote the report and integrated the project. Shaon evaluated predictions and verified dataset statistics. Sahed prepared the dataset and implemented YOLO11n inference. Foysal compared thresholds and prepared visualizations. ChatGPT assisted with code, checks, documentation and packaging.
+Sabbir led the team, optimized fusion, analyzed errors, wrote the report and integrated the project. Shaon evaluated predictions and verified dataset statistics. Sahed prepared the dataset and implemented YOLO11n inference. Foysal compared thresholds and prepared visualizations. 
 
 ## Sources
 
