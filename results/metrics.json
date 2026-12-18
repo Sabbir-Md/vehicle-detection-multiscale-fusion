@@ -1,0 +1,44 @@
+{
+  "method": "YOLO11n three-scale weighted box fusion",
+  "image_count": 400,
+  "annotated_vehicles": 1236,
+  "eligible_vehicles": 1226,
+  "vehicle_ap50": 0.7742223305621951,
+  "evaluator": "pycocotools COCOeval (independent evaluation)",
+  "match_iou": 0.5,
+  "ap50_max_detections_per_image": 100,
+  "input_sizes": [
+    640,
+    960,
+    1280
+  ],
+  "fusion_iou": 0.55,
+  "nms_iou": 0.7,
+  "confidence_floor": 0.001,
+  "fused_predictions": 27961,
+  "controlled_comparison_640px": {
+    "threshold_max_detections_per_image": 300,
+    "thresholds": [
+      {
+        "confidence": 0.25,
+        "raw_predictions": 926,
+        "ignored_predictions": 26,
+        "tp": 712,
+        "fp": 188,
+        "fn": 514,
+        "precision": 0.7911111111111111,
+        "recall": 0.5807504078303426
+      },
+      {
+        "confidence": 0.5,
+        "raw_predictions": 502,
+        "ignored_predictions": 3,
+        "tp": 474,
+        "fp": 25,
+        "fn": 752,
+        "precision": 0.9498997995991983,
+        "recall": 0.3866231647634584
+      }
+    ]
+  }
+}
